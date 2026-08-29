@@ -1,0 +1,8 @@
+# .dockerignore
+.DS_Store
+.git
+.gitignore
+README.md
+.vscode
+screenshot/
+target/
